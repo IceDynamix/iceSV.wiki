@@ -1,6 +1,6 @@
-## Image
+_Image missing_
 
-_missing_
+Status: Complete ✔️
 
 ## Purpose
 
