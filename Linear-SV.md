@@ -1,10 +1,10 @@
-_Image missing_
-
 Status: Complete ✔️
+
+![Linear SV](https://i.imgur.com/0PjeJ2H.png)
 
 ## Purpose
 
-Creates a linear change of velocity over a specified timespan with n points.
+Creates a linear change of velocity over a specified timespan with n points. It can also handle negative values as well.
 
 ## Example
 
@@ -14,6 +14,5 @@ It can create a linear change from 0.5x to 2.0x over the timespan of offset 500m
 | -------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | Velocity | 0.50x | 0.65x | 0.80x | 0.95x | 1.10x | 1.25x | 1.40x | 1.55x | 1.70x | 1.85x | 2.00x |
 
-## Usage
+Refer to the image at the top of the page for the settings used in iceSV to create that specific effect. Please note, that the final SV does not count towards the 10 intermediate SV count.
 
-_missing_
